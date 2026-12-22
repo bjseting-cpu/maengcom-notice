@@ -1,3 +1,13 @@
 {
-  "downloads": []
+  "downloads": [
+    {
+      "id": "yycampro",
+      "name": "YYCam Pro",
+      "category": "카메라",
+      "version": "3.22.0.0",
+      "downloadUrl": "https://yydl-global.yystatic.com/client/yycam/3.22.0.0/YYCamProSetup_official-3.22.0.0.exe",
+      "officialUrl": "https://yycampro.com/ko",
+      "downloadType": "direct"
+    }
+  ]
 }
