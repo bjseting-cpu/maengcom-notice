@@ -1,6 +1,15 @@
 {
   "downloads": [
     {
+  "id": "xsplit",
+  "name": "XSplit Broadcaster",
+  "category": "방송 프로그램",
+  "version": "4.6.2609.2803",
+  "downloadUrl": "https://cdn.xsplit.com/download/bc/m54/4.6.2609.2803/XSplit_Broadcaster_4.6.2609.2803-xsolla.exe",
+  "officialUrl": "https://www.xsplit.com/",
+  "downloadType": "direct"
+}
+    {
       "id": "yycampro",
       "name": "YYCam Pro",
       "category": "카메라",
